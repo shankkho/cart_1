@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.container{
+    height: 100vh;
+    width: 100%;
+   background-color: black;
+   display: flex;
+   flex-direction: column;
+}
+.head{
+    color: aliceblue;
+    text-align: center;
+}
+.chat{
+    margin-top: 40px;
+}
+
+h3{
+    color: aliceblue;
+    font-weight: normal;
+    
+    margin-top: 15px;
+   
+    padding: 15px;
+    margin: 10px;
+}
+.recev{
+background-color: aliceblue;
+color: black;
+ border-radius: 10px 10px 10px 0px;
+}
+.send{
+    text-align: right;
+    background-color: cornflowerblue;
+     border-radius: 10px 10px 0px 10px;
+}
